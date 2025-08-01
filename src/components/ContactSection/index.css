@@ -1,0 +1,16 @@
+.contact-icon {
+  font-size: 2.2rem;
+  color: #007bff;
+  margin-bottom: 0.5rem;
+}
+.social-links .btn {
+  border-radius: 30px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  transition: background 0.2s, color 0.2s, box-shadow 0.2s;
+}
+.social-links .btn:hover {
+  background: linear-gradient(90deg, #007bff, #00c6ff);
+  color: #fff;
+  box-shadow: 0 4px 16px rgba(0, 123, 255, 0.13);
+}
