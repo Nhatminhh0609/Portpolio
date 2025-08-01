@@ -8,16 +8,16 @@
       </div>
       <div class="row">
         <div
-          class="col-lg-4 col-md-6 mb-4"
+          class="col-lg-6 col-md-6 mb-4"
           v-for="project in projects"
           :key="project.id"
         >
           <div class="card h-100 border-0 shadow-sm project-card">
-            <img
+            <!-- <img
               :src="project.image"
               class="card-img-top"
               :alt="project.title"
-            />
+            /> -->
             <div class="card-body d-flex flex-column">
               <h5 class="card-title">{{ project.title }}</h5>
               <p class="card-text flex-grow-1">{{ project.description }}</p>
@@ -30,13 +30,13 @@
                 >
               </div>
               <div class="project-links">
-                <a
+                <!-- <a
                   :href="project.demo"
                   class="btn btn-primary btn-sm me-2"
                   target="_blank"
                 >
                   <i class="bi bi-eye me-1"></i>Demo
-                </a>
+                </a> -->
                 <a
                   :href="project.github"
                   class="btn btn-outline-secondary btn-sm"
@@ -60,34 +60,23 @@ export default {
       projects: [
         {
           id: 1,
-          title: "Nền tảng thương mại điện tử B2B",
+          title: "Web Site Quản lý dịch vụ ăn uống",
           description:
-            "Platform quản lý bán hàng đa kênh với 50k+ sản phẩm, tích hợp Shopee, TikTok, Facebook.",
+            "Website Quản lý dịch vụ ăn uống là hệ thống hỗ trợ các nhà hàng, quán ăn, hoặc đơn vị cung cấp suất ăn trong việc quản lý thực đơn, đơn hàng, khách hàng và nhân viên. Nền tảng giúp tự động hóa quy trình đặt món, thanh toán và theo dõi doanh thu, đồng thời tối ưu hiệu suất phục vụ và trải nghiệm khách hàng. Hệ thống được xây dựng theo mô hình MVC, sử dụng Laravel cho backend và Vue.js cho frontend, mang lại giao diện thân thiện và hiệu năng ổn định.",
           image:
             "https://via.placeholder.com/400x250/28a745/ffffff?text=E-commerce+Platform",
-          technologies: ["Vue.js", "Laravel", "MySQL", "Redis"],
-          demo: "#",
-          github: "#",
+          technologies: ["Vue.js", "Laravel", "MySQL", "Boostrap"],
+
+          github: "https://github.com/Nhatminhh0609",
         },
         {
           id: 2,
-          title: "Hệ thống quản lý bán hàng",
+          title: "Shoppe Clone",
           description:
-            "CRM system giúp doanh nghiệp quản lý khách hàng và đơn hàng hiệu quả.",
+            "Shopee Clone là website thương mại điện tử mô phỏng theo nền tảng Shopee, cung cấp các tính năng mua sắm trực tuyến hiện đại như đăng ký người dùng, đăng sản phẩm, tìm kiếm, lọc sản phẩm, giỏ hàng, đặt hàng và thanh toán. ",
           image:
             "https://via.placeholder.com/400x250/17a2b8/ffffff?text=CRM+System",
-          technologies: ["React", "Node.js", "PostgreSQL"],
-          demo: "#",
-          github: "#",
-        },
-        {
-          id: 3,
-          title: "Chatbot thông minh",
-          description:
-            "AI chatbot sử dụng OpenAI GPT-4 để hỗ trợ khách hàng 24/7.",
-          image:
-            "https://via.placeholder.com/400x250/6f42c1/ffffff?text=AI+Chatbot",
-          technologies: ["Python", "FastAPI", "OpenAI", "Docker"],
+          technologies: ["React", "RestAPI", "Typescript", "TailwindCSS"],
           demo: "#",
           github: "#",
         },

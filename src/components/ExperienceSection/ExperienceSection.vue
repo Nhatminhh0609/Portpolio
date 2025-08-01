@@ -19,14 +19,6 @@
                       {{ job.position }} • {{ job.period }}
                     </p>
                     <p class="card-text">{{ job.description }}</p>
-                    <div class="technologies">
-                      <span
-                        v-for="tech in job.technologies"
-                        :key="tech"
-                        class="badge me-1"
-                        >{{ tech }}</span
-                      >
-                    </div>
                   </div>
                 </div>
               </div>
@@ -45,30 +37,11 @@ export default {
       experience: [
         {
           id: 1,
-          company: "Tech Company",
-          position: "Senior Web Developer",
-          period: "2022 - Hiện tại",
+          company: "Duy Tân University ",
+          position: "Software Engineering",
+          period: "2021 - Hiện tại",
           description:
-            "Phát triển và maintain các ứng dụng web quy mô lớn, tối ưu hiệu suất và trải nghiệm người dùng.",
-          technologies: ["Vue.js", "Laravel", "AWS", "MySQL"],
-        },
-        {
-          id: 2,
-          company: "Startup ABC",
-          position: "Full-stack Developer",
-          period: "2020 - 2022",
-          description:
-            "Xây dựng hệ thống thương mại điện tử từ đầu, từ thiết kế database đến triển khai production.",
-          technologies: ["React", "Node.js", "MongoDB", "Docker"],
-        },
-        {
-          id: 3,
-          company: "Digital Agency",
-          position: "Web Developer",
-          period: "2019 - 2020",
-          description:
-            "Phát triển website cho các khách hàng doanh nghiệp, tối ưu SEO và performance.",
-          technologies: ["PHP", "WordPress", "JavaScript", "MySQL"],
+            "Là sinh viên đang học tập và trao dồi kiến thức về lập trình Web",
         },
       ],
     };
